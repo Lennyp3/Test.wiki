@@ -28,6 +28,6 @@
 - [Asawari](https://www.openstreetmap.org/user/Asawari)
 - [TMunoz](https://www.openstreetmap.org/user/TMunoz)
 - [vmbarela](https://www.openstreetmap.org/user/vmbarela)
-- [Francis K](https://www.openstreetmap.org/user/Francis K)
-- [Seyfu Lakew](https://www.openstreetmap.org/user/Seyfu%20 Lakew)
+- [Francis K](https://www.openstreetmap.org/user/Francis%20K)
+- [Seyfu Lakew](https://www.openstreetmap.org/user/Seyfu%20Lakew)
 - [Allie Moore](https://www.openstreetmap.org/user/Allie%20Moore)
