@@ -10,7 +10,7 @@
 ## Current Team Members
 - [Heidi_Baum](https://www.openstreetmap.org/user/Heidi_Baum)
 - [Reemal](https://www.openstreetmap.org/user/Reemal)
-- [sdelgerbayar](https://www.openstreetmap.org/users/delgerbayar)
+- [sdelgerbayar](https://www.openstreetmap.org/users/sdelgerbayar)
 - [cdruck](https://www.openstreetmap.org/user/cdruck)
 - [ggando_lyft](https://www.openstreetmap.org/user/ggando_lyft)
 - [najohns](https://www.openstreetmap.org/user/najohns)
