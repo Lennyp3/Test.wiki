@@ -21,7 +21,7 @@
 - [mtri1](https://www.openstreetmap.org/user/mtri1)
 - [Fikadu Balcha](https://www.openstreetmap.org/user/Fikadu%20Balcha)
 ## Past Team Members
-- [MeghanKNG](https://www.openstreetmap.org/user/MeghanKNG)
+- [MeghanKNg](https://www.openstreetmap.org/user/MeghanKNg)
 - [Lukas A](https://www.openstreetmap.org/user/Lukas%20A)
 - [Kendra R](https://www.openstreetmap.org/user/Kendra%20R)
 - [educia27](https://www.openstreetmap.org/user/educia27)
