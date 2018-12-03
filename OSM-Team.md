@@ -5,6 +5,8 @@
 - avelex
 ## Policy Lead
 - aibsen
+## Quality Control Lead
+- Marty Macandog
 ## Current Team Members
 - Heidi_Baum
 - Reemal
@@ -20,7 +22,6 @@
 - Fikadu Balcha
 ## Past Team Members
 - MeghanKNG
-- Marty Macandog
 - Lukas A
 - Kendra R
 - educia27
