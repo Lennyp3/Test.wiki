@@ -15,7 +15,7 @@
 - [ggando_lyft](https://www.openstreetmap.org/user/ggando_lyft)
 - [najohns](https://www.openstreetmap.org/user/najohns)
 - [Vernon_Langley](https://www.openstreetmap.org/user/Vernon_Langley)
-- [zmoore](https://www.openstreetmap.org/user/zmoore)
+- [zmoore_lyft](https://www.openstreetmap.org/user/zmoore_lyft)
 - [LennyPak](https://www.openstreetmap.org/user/LennyPak)
 - [ragingtoro](https://www.openstreetmap.org/user/ragingtoro)
 - [mtri1](https://www.openstreetmap.org/user/mtri1)
